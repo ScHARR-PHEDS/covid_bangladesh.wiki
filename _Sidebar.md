@@ -1,1 +1,1 @@
-this is a custom sidebar to describe the overall project
+COVID-19 Capacity model using Simmer package in R
