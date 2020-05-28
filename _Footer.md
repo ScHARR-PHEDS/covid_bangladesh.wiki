@@ -1,1 +1,1 @@
-Footer on every page
+Covid Bangladesh Project - Robert Smith & Tazeen Tahsina
